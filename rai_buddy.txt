@@ -1,0 +1,6 @@
+changed password for admin to 
+admin123
+admin@1234
+
+but in case it doesn't work then just change the password through admin portal😅😅😂
+first import the banquet db.sql under db named "Banquet DB"
